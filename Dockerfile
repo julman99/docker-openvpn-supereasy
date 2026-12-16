@@ -1,4 +1,4 @@
-FROM alpine:3.23.4
+FROM alpine:3.25.1
 RUN  apk add --no-cache \
     openvpn=2.6.23-r1 \
     easy-rsa \
