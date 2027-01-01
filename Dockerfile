@@ -1,6 +1,6 @@
 FROM alpine:3.25.1
 RUN  apk add --no-cache \
-    openvpn=2.6.23-r1 \
+    openvpn=2.7.10-r0 \
     easy-rsa \
     iptables \
     ipcalc \
